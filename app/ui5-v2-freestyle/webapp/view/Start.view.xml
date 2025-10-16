@@ -1,0 +1,15 @@
+<mvc:View xmlns:table="sap.ui.table" xmlns:smartfilterbar="sap.ui.comp.smartfilterbar"
+    xmlns:smarttable="sap.ui.comp.smarttable" controllerName="ui5v2freestyle.controller.Start"
+    xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <VBox id="_IDGenVBox" renderType="Bare" height="100%">
+            <smarttable:SmartTable id="Table" entitySet="ProductsAnalytics" enableAutoBinding="true"
+                tableType="AnalyticalTable" smartFilterId="FilterBar" enableAutoColumnWidth="true"
+                initialise="onInitSmartTable">
+                <smarttable:layoutData>
+                    <FlexItemData id="_IDGenFlexItemData1" growFactor="1" />
+                </smarttable:layoutData>
+            </smarttable:SmartTable>
+        </VBox>
+    </Page>
+</mvc:View>

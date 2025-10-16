@@ -1,0 +1,32 @@
+{
+  "name": "ui5-cap-sandbox-analytical",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "repository": "<Add your repository here>",
+  "license": "UNLICENSED",
+  "private": true,
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": ":memory:"
+        }
+      }
+    },
+    "middlewares": {
+      "before": [
+        "./srv/middleware"
+      ]
+    }
+  },
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.15.5",
+    "@cap-js/sqlite": "^2.0.3",
+    "@sap/cds": "^9.4.3",
+    "express": "^4"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  }
+}
